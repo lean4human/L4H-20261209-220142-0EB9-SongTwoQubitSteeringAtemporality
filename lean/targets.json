@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-220142-0EB9-SongTwoQubitSteeringAtemporality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove that every two-qubit density operator that is Einstein–Podolsky–Rosen (EPR) steerable by a finite family of binary projective measurements in at least one direction is atemporal.",
+          "title": "Does EPR steering guarantee atemporality for two qubits? (Song et al.)",
+          "value": "The implication would make steering in either direction a certificate that the observed correlations exclude a purely temporal causal explanation."
+        },
+        "zh": {
+          "statement": "证明或否证以下命题。若一个双量子比特密度算符在至少一个方向上可由有限组二元投影测量实现爱因斯坦–波多尔斯基–罗森（EPR）导引，则它具有非时间性。",
+          "title": "双量子比特的 EPR 导引是否保证非时间性？（Song 等）",
+          "value": "若该蕴含成立，任一方向的导引都可以作为证据，排除观测关联的纯时间因果解释。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Minjeong Song",
+          "Varun Narasimhachar",
+          "Bartosz Regula",
+          "Thomas J. Elliott",
+          "Mile Gu"
+        ],
+        "locator": "arXiv:2306.09336v2. Discussion, printed and PDF p. 5, upper right column, the steering clause of “And if so, is it guaranteed by steering or Bell non-locality [48]?”",
+        "path": "README.md",
+        "prior_credit": "Song et al. pose the question in the Discussion. TrureTuring formalizes a counterexample using two projective settings at revision 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5 in SteeringTemporalCompatibilityRefutation.result.",
+        "revision": "35f12d8ef142619c40bb92e389462bf25a32c981",
+        "sha256": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d"
+      },
+      "state": "preparing",
+      "target_digest": "23a75b6c1b7200521433defdc5cc94cb0d6be4a8ae24529c69c49c963641c9ad"
+    }
+  }
 }
