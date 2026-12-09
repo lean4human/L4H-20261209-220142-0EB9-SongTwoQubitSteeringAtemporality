@@ -1,0 +1,79 @@
+{
+  "clauses": [
+    {
+      "excerpt": "is it guaranteed by steering or Bell non-locality [48]?",
+      "id": "steering-implication",
+      "lean_fragment": "def wishpool_target_prop : Prop :=",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-35f12d8ef142619c40bb92e389462bf25a32c981",
+  "reading": {
+    "en": {
+      "contribution": "The registered proposition makes the source question precise with a universal quantifier over two-qubit operators, an either-direction finite binary projective steering witness, the Eq. (3) channel criterion, and the conclusion that both temporal directions are incompatible.",
+      "credit": "The open question is credited to Minjeong Song, Varun Narasimhachar, Bartosz Regula, Thomas J. Elliott, and Mile Gu in the Discussion on arXiv:2306.09336v2, p. 5. The fixed TrureTuring result is credited separately as a prior formal refutation at revision 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5.",
+      "motivation": "Song et al. ask whether steering is already sufficient to certify atemporality after exhibiting that entanglement and atemporality differ. The target tests that question for every two-qubit density operator and a finite projective steering witness in either direction.",
+      "statement": "Prove or disprove that every two-qubit density operator that is Einstein–Podolsky–Rosen (EPR) steerable by a finite family of binary projective measurements in at least one direction is atemporal.",
+      "title": "Does EPR steering guarantee atemporality for two qubits? (Song et al.)"
+    },
+    "zh": {
+      "contribution": "登记命题用算符上的全称量词、任一方向的有限二元投影导引见证、式 (3) 的量子信道判据以及两个方向均不相容的结论精确定义论文问题。",
+      "credit": "开放问题归于 Minjeong Song、Varun Narasimhachar、Bartosz Regula、Thomas J. Elliott 与 Mile Gu，出处是 arXiv:2306.09336v2 第 5 页讨论部分。固定 TrureTuring 结果另按 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5 记为先前形式化否证。",
+      "motivation": "Song 等人在说明纠缠与非时间性并不等同后，追问导引是否已经足以保证非时间性。本题对每个双量子比特密度算符检验任一方向的有限投影导引是否排除两个时间方向。",
+      "statement": "证明或否证以下命题。若一个双量子比特密度算符在至少一个方向上可由有限组二元投影测量实现爱因斯坦–波多尔斯基–罗森（EPR）导引，则它具有非时间性。",
+      "title": "双量子比特的 EPR 导引是否保证非时间性？（Song 等）"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-220142-0EB9-SongTwoQubitSteeringAtemporality",
+  "review_scope": {
+    "boundary_cases": "The quantifier permits any finite number of settings, including n = 0 at the type level, while a witness must still supply projective pairs and a failed LHS decomposition. The swapped operator supplies the other steering direction.",
+    "correspondence": {
+      "conclusion": "The target concludes songAtemporal R, namely failure of songTemporalForward R and failure of the same criterion after swapping the tensor factors.",
+      "correspondence": "The source's at-least-one-direction steering question is represented by the disjunction, while the source's atemporality requirement is represented by incompatibility in both temporal directions.",
+      "definitions": "The frozen definitions use a positive semidefinite trace-one two-qubit operator, the swap anticommutator kernel from Eq. (3), CPTP compatibility in each direction, finite binary projective pairs, conditional assemblages, and deterministic-response local hidden states.",
+      "hypotheses": "The Lean target quantifies over every SongTwoQubitOperator R satisfying R.PosSemidef and R.trace = 1, then assumes songSteerableBA R or songSteerableBA of the swapped operator.",
+      "reviewer": "site-review-P2cjSexbUZro1ZooOSZf6eKt3NqNqxyy6aBhIPX-d48",
+      "scope": "This item covers the steering clause only. The separate Bell-nonlocality subquestion and the broader question about atemporality implying entanglement remain separately located in the paper Discussion.",
+      "source_statement": "The source Discussion asks whether atemporality is guaranteed by steering or Bell non-locality. This review fixes the steering subquestion and preserves the source's open-question status."
+    },
+    "dependencies": "The target depends on the frozen definitions of partial trace, swap, Kronecker products, positive semidefiniteness, completely positive maps, trace preservation, assemblages, and deterministic-response LHS decompositions.",
+    "domains": "All operators are finite two-qubit complex matrices, the setting index is Fin n for an arbitrary finite n, and response functions are all maps Fin n to Bool.",
+    "nonvacuity": "The fixed upstream witness uses n = 2 with Pauli X and Z projective measurements, proves the density conditions, and proves steering from B to A, so the antecedent is realized by an explicit state.",
+    "preparer": "site-publication-35f12d8ef142619c40bb92e389462bf25a32c981",
+    "reviewer": "site-review-P2cjSexbUZro1ZooOSZf6eKt3NqNqxyy6aBhIPX-d48",
+    "source_sha256": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d",
+    "target_digest": "23a75b6c1b7200521433defdc5cc94cb0d6be4a8ae24529c69c49c963641c9ad"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Minjeong Song",
+      "Varun Narasimhachar",
+      "Bartosz Regula",
+      "Thomas J. Elliott",
+      "Mile Gu"
+    ],
+    "locator": "arXiv:2306.09336v2. Discussion, printed and PDF p. 5, upper right column, the steering clause of “And if so, is it guaranteed by steering or Bell non-locality [48]?”",
+    "path": "README.md",
+    "prior_credit": "Song et al. pose the question in the Discussion. TrureTuring formalizes a counterexample using two projective settings at revision 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5 in SteeringTemporalCompatibilityRefutation.result.",
+    "revision": "35f12d8ef142619c40bb92e389462bf25a32c981",
+    "sha256": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d"
+  },
+  "source_digest": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d",
+  "sources": {
+    "README.md": {
+      "sha256": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap\nimport Mathlib.Analysis.CStarAlgebra.CStarMatrix\nimport Mathlib.Analysis.Matrix.Order\nimport Mathlib.LinearAlgebra.Matrix.Kronecker\n\nopen Matrix\nopen scoped BigOperators ComplexOrder Kronecker\n\nabbrev SongQubitOperator := Matrix (Fin 2) (Fin 2) ℂ\nabbrev SongTwoQubitOperator := Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ\nabbrev SongCStarQubitOperator := CStarMatrix (Fin 2) (Fin 2) ℂ\n\nnoncomputable def songTraceOutSecond (R : SongTwoQubitOperator) : SongQubitOperator :=\n  fun a c => ∑ b : Fin 2, R (a, b) (c, b)\n\n/-- The anticommutator in Eq. (3) of Song et al. -/\nnoncomputable def songTemporalKernel (R : SongTwoQubitOperator) : SongTwoQubitOperator :=\n  let S := (1 : SongTwoQubitOperator).submatrix id Prod.swap\n  let A := songTraceOutSecond R ⊗ₖ ((1 / 2 : ℂ) • (1 : SongQubitOperator))\n  A * S + S * A\n\n/-- The identity acts on the first factor. The channel acts on each second-factor block. -/\nnoncomputable def songTemporalForward (R : SongTwoQubitOperator) : Prop :=\n  ∃ E : CompletelyPositiveMap SongCStarQubitOperator SongCStarQubitOperator,\n    (∀ M : SongCStarQubitOperator, Matrix.trace (E M) = Matrix.trace M) ∧\n      R = Matrix.of (fun p q =>\n        (CStarMatrix.ofMatrix.symm (E (CStarMatrix.ofMatrix\n          (Matrix.of fun b d => songTemporalKernel R (p.1, b) (q.1, d))))) p.2 q.2)\n\nnoncomputable def songAtemporal (R : SongTwoQubitOperator) : Prop :=\n  ¬ songTemporalForward R ∧ ¬ songTemporalForward (R.submatrix Prod.swap Prod.swap)\n\ndef songBinaryProjective {n : ℕ} (P : Fin n → Bool → SongQubitOperator) : Prop :=\n  (∀ x b, IsStarProjection (P x b)) ∧ ∀ x, P x false + P x true = 1\n\n/-- Alice's unnormalized conditional states for Bob's measurements. -/\nnoncomputable def songAssemblage {n : ℕ} (R : SongTwoQubitOperator)\n    (P : Fin n → Bool → SongQubitOperator) : Fin n → Bool → SongQubitOperator :=\n  fun x b => songTraceOutSecond ((1 ⊗ₖ P x b) * R)\n\n/-- Local hidden states indexed by deterministic responses to all settings. -/\ndef songHasLHS {n : ℕ} (σ : Fin n → Bool → SongQubitOperator) : Prop :=\n  ∃ H : (Fin n → Bool) → SongQubitOperator,\n    (∀ response, (H response).PosSemidef) ∧\n      ∀ x b, (∑ response, if response x = b then H response else 0) = σ x b\n\nnoncomputable def songSteerableBA (R : SongTwoQubitOperator) : Prop :=\n  ∃ n : ℕ, ∃ P : Fin n → Bool → SongQubitOperator,\n    songBinaryProjective P ∧ ¬ songHasLHS (songAssemblage R P)\n\n/-- Song et al., Discussion, p. 5, the two-qubit steering implication. -/\nnoncomputable def wishpool_target_prop : Prop :=\n  ∀ R : SongTwoQubitOperator,\n    (R.PosSemidef ∧ R.trace = 1) →\n    (songSteerableBA R ∨ songSteerableBA (R.submatrix Prod.swap Prod.swap)) →\n    songAtemporal R\n",
+    "state": "preparing",
+    "target_digest": "23a75b6c1b7200521433defdc5cc94cb0d6be4a8ae24529c69c49c963641c9ad"
+  },
+  "target_id": "proposition"
+}
