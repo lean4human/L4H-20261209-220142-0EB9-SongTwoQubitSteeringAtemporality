@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The either-direction disjunction and explicit subsystem swap cover steering from B to A and from A to B. The finite setting quantifier is retained instead of replacing it with a fixed two-setting instance.",
+      "clause": "steering-implication",
+      "conclusion": "The target's songAtemporal predicate requires ¬ songTemporalForward R and ¬ songTemporalForward after the subsystem swap, which is the source meaning of incompatibility with both temporal directions.",
+      "definitions": "The finite projective steering witness, conditional assemblage, deterministic response functions and LHS decomposition match the frozen definitions and the source's steering terminology.",
+      "dependencies": "The bridge in Solution.lean maps the upstream QuantumChannel to a CompletelyPositiveMap, reuses trace preservation and identifies the blockwise Eq. (3) action by congrArg, preserving the fixed target definitions.",
+      "hypotheses": "The target requires positive semidefiniteness and trace one, exactly the density-operator restriction used for the source's spatial two-qubit discussion.",
+      "nonvacuity": "The pinned upstream result supplies stateR, a density proof, two projective settings and state_steering, then proves temporal compatibility from A to B, so the negation is witnessed on a nonempty antecedent.",
+      "quantifiers": "The source asks a general guarantee, and the Lean target uses ∀ R over all two-qubit operators with an antecedent that accepts steering in at least one of the two directions.",
+      "scope_and_credit": "The excerpt is the steering part of Song et al.'s question on p. 5. Bell non-locality is not claimed solved, and the prior-solution credit is assigned to the pinned TrureTuring result rather than to the paper authors.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9a7766d627fe8dddc6e079c8cf307df8378d7a0b2ea43acef77312af6f2c76ff",
+  "repository": "lean4human/L4H-20261209-220142-0EB9-SongTwoQubitSteeringAtemporality",
+  "reviewer_operation": "site-review-P2cjSexbUZro1ZooOSZf6eKt3NqNqxyy6aBhIPX-d48",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The review checked the full requested steering implication against the Discussion sentence on PDF page 5, Eq. (3) and the temporal definitions on page 3, Result 1 on page 4, the frozen README and Target.lean, the decoded bilingual publication request, the pinned declaration and the fixed Solution.lean. The Bell-nonlocality clause and the distinct entanglement implication are recorded as separate questions rather than silently folded into this target.",
+  "source_digest": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d",
+  "target_id": "proposition"
+}

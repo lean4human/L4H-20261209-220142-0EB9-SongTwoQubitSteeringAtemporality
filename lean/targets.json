@@ -24,6 +24,30 @@
           "value": "若该蕴含成立，任一方向的导引都可以作为证据，排除观测关联的纯时间因果解释。"
         }
       },
+      "review": {
+        "boundary_cases": "The quantifier permits any finite number of settings, including n = 0 at the type level, while a witness must still supply projective pairs and a failed LHS decomposition. The swapped operator supplies the other steering direction.",
+        "correspondence": {
+          "conclusion": "The target concludes songAtemporal R, namely failure of songTemporalForward R and failure of the same criterion after swapping the tensor factors.",
+          "correspondence": "The source's at-least-one-direction steering question is represented by the disjunction, while the source's atemporality requirement is represented by incompatibility in both temporal directions.",
+          "definitions": "The frozen definitions use a positive semidefinite trace-one two-qubit operator, the swap anticommutator kernel from Eq. (3), CPTP compatibility in each direction, finite binary projective pairs, conditional assemblages, and deterministic-response local hidden states.",
+          "hypotheses": "The Lean target quantifies over every SongTwoQubitOperator R satisfying R.PosSemidef and R.trace = 1, then assumes songSteerableBA R or songSteerableBA of the swapped operator.",
+          "reviewer": "site-review-P2cjSexbUZro1ZooOSZf6eKt3NqNqxyy6aBhIPX-d48",
+          "scope": "This item covers the steering clause only. The separate Bell-nonlocality subquestion and the broader question about atemporality implying entanglement remain separately located in the paper Discussion.",
+          "source_statement": "The source Discussion asks whether atemporality is guaranteed by steering or Bell non-locality. This review fixes the steering subquestion and preserves the source's open-question status."
+        },
+        "dependencies": "The target depends on the frozen definitions of partial trace, swap, Kronecker products, positive semidefiniteness, completely positive maps, trace preservation, assemblages, and deterministic-response LHS decompositions.",
+        "domains": "All operators are finite two-qubit complex matrices, the setting index is Fin n for an arbitrary finite n, and response functions are all maps Fin n to Bool.",
+        "evidence": {
+          "audit_sha256": "6c03c1f97328dbdacdfa9f849f8dea06434c54d4414284db9cbf4ec85c94970e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9a7766d627fe8dddc6e079c8cf307df8378d7a0b2ea43acef77312af6f2c76ff"
+        },
+        "nonvacuity": "The fixed upstream witness uses n = 2 with Pauli X and Z projective measurements, proves the density conditions, and proves steering from B to A, so the antecedent is realized by an explicit state.",
+        "preparer": "site-publication-35f12d8ef142619c40bb92e389462bf25a32c981",
+        "reviewer": "site-review-P2cjSexbUZro1ZooOSZf6eKt3NqNqxyy6aBhIPX-d48",
+        "source_sha256": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d",
+        "target_digest": "23a75b6c1b7200521433defdc5cc94cb0d6be4a8ae24529c69c49c963641c9ad"
+      },
       "source": {
         "authors": [
           "Minjeong Song",
@@ -38,7 +62,7 @@
         "revision": "35f12d8ef142619c40bb92e389462bf25a32c981",
         "sha256": "02e6d0c3ad8a3864c39b715fdd519ff5a11de2b88b9b824f8f162b2d924ee42d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "23a75b6c1b7200521433defdc5cc94cb0d6be4a8ae24529c69c49c963641c9ad"
     }
   }
